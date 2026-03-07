@@ -8,15 +8,15 @@
 ## Сборка
 
 ```bash
-cd /Users/blant/GoLangProject/lessons/cerber
+cd cerber
 go build -o cerber .
 ```
 
 ## Установка в PATH
 
 ```bash
-cd /Users/blant/GoLangProject/lessons/cerber
-go build -o /Users/blant/go/bin/cerber .
+cd cerber
+go build -o bin/cerber .
 ```
 
 Проверка:
@@ -29,6 +29,6 @@ cerber version
 ## Локальные тесты
 
 ```bash
-cd /Users/blant/GoLangProject/lessons/cerber
+cd cerber
 go test ./...
 ```
