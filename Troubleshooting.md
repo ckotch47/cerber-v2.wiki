@@ -1,22 +1,5 @@
 # Troubleshooting
 
-## `which cerber` показывает не тот бинарник
-
-Проблема:
-- В системе может быть несколько `cerber` (`/usr/local/bin`, `~/go/bin`).
-
-Проверка:
-
-```bash
-which cerber
-cerber version
-/usr/local/bin/cerber version
-/Users/blant/go/bin/cerber version
-```
-
-Решение:
-- Обновить бинарник именно по пути, который выдает `which cerber`.
-- При необходимости поправить `PATH` порядок.
 
 ## Команда `find`/`find path` ругается на wordlist
 
