@@ -13,7 +13,7 @@
 Примеры:
 
 ```bash
-cerber look qatoria.ru
+cerber look example.ru
 cerber look 8.8.8.8
 ```
 
@@ -33,7 +33,7 @@ cerber look 8.8.8.8
 Пример:
 
 ```bash
-cerber find ecofamilyschool.ru -w ./subdomains-500.txt -r --max-depth 2 -c 20
+cerber find example.ru -w ./subdomains-500.txt -r --max-depth 2 -c 20
 ```
 
 ## `find path`
@@ -52,7 +52,7 @@ cerber find ecofamilyschool.ru -w ./subdomains-500.txt -r --max-depth 2 -c 20
 Пример:
 
 ```bash
-cerber find path app.dev.ecofamilyschool.ru -w ./hidden-path.txt -e 404 -e 429 -t 1 --request-timeout 10
+cerber find path example.ru -w ./hidden-path.txt -e 404 -e 429 -t 1 --request-timeout 10
 ```
 
 ## `google links`
@@ -66,7 +66,7 @@ cerber find path app.dev.ecofamilyschool.ru -w ./hidden-path.txt -e 404 -e 429 -
 Пример:
 
 ```bash
-cerber google links qatoria.ru --mode all
+cerber google links example.ru --mode all
 ```
 
 ## `api scan`
