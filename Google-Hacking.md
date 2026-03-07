@@ -5,13 +5,13 @@
 ## Запуск
 
 ```bash
-cerber google links qatoria.ru
+cerber google links example.ru
 ```
 
 или с режимами:
 
 ```bash
-cerber google links qatoria.ru --mode 1,5,12
+cerber google links example.ru --mode 1,5,12
 ```
 
 ## Режимы
